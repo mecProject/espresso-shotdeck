@@ -1,24 +1,39 @@
 {
   "channel": "beta",
   "full_artifact": {
-    "filename": "shotdeck-0.2.15b1-full.tar.gz",
-    "install_tree_sha256": "cfc3c378d81a90eb1ddf1a8cf57530c850ac53b1c3d62762442f0a22d3fee585",
-    "sha256": "4a943fb18e933ee8fd9be3d405b6831bdc0434079616530ab15419349974dc7e",
-    "size": 65454695,
-    "url": "https://support.espresso-shotdeck.com/updates/artifacts/shotdeck-0.2.15b1-full.tar.gz"
+    "filename": "shotdeck-0.2.15-full.tar.gz",
+    "install_tree_sha256": "b1f7a41602eff051aadb2c5492d339c1d9c9ed33ad2c0647f1d0ea075e8e314e",
+    "sha256": "d55e62083d5327cb9fe36dda49691c9e2ca5e8d4923499e73ad63e7636881439",
+    "size": 65498484,
+    "url": "https://support.espresso-shotdeck.com/updates/artifacts/shotdeck-0.2.15-full.tar.gz"
   },
   "min_updater_version": "0.2.4",
   "notes": [
     "Shotdeck no longer offers wireless brew by weight: with La Marzocco's current machine firmware it no longer stops a shot. A Shotdeck that was set to wireless is wired again and says so until you close the notice. Have your installer reconnect the paddle cable, and until then stop each shot with the paddle.",
-    "Weigh your dose on the scale before a shot. The dose is recorded with the shot, and a profile with Target by ratio stops at the dose \u00d7 the ratio. The profile's saved dose brews exactly its target yield.",
+    "Weigh your dose on the scale before a shot. The dose is recorded with the shot and stays through a rinse. A profile with Target by ratio stops at the dose \u00d7 the ratio, and the profile's saved dose brews exactly its target yield.",
     "Shotdeck notices when the shots of a profile run faster or slower although nothing was changed. It tells you which way to turn the grinder.",
     "Keep a bag for each bean. Shotdeck shows how fresh the beans are and how many shots are left, and can remind you when the beans run low.",
     "Home Assistant and other programs in your home network can read Shotdeck's state, switch the machine on or to standby, and select a profile. This is off until you switch it on under Settings \u2192 Home Assistant & local API.",
     "The display now speaks German wherever German is chosen. One language setting covers the display and the web interface.",
     "Use a saved shot as a profile's ideal flow curve. Shotdeck reminds you when a backflush, the water filter, descaling or the group gasket is due.",
-    "You can switch the machine Bluetooth connection off, for example to use the La Marzocco app. On REV15, the status light shows steady green when the machine is ready. Fixed: an update after a factory reset could leave Shotdeck stopped, and the screen flashed white at start."
+    "You can switch the machine Bluetooth connection off, for example to use the La Marzocco app. On REV15, the status light shows steady green when the machine is ready.",
+    "Fixed: an update after a factory reset could leave Shotdeck stopped, and the screen flashed white at start. On REV15, an idle Shotdeck could ask to be re-armed while its memory card was busy."
   ],
   "notes_history": [
+    {
+      "channel": "beta",
+      "notes": [
+        "Shotdeck no longer offers wireless brew by weight: with La Marzocco's current machine firmware it no longer stops a shot. A Shotdeck that was set to wireless is wired again and says so until you close the notice. Have your installer reconnect the paddle cable, and until then stop each shot with the paddle.",
+        "Weigh your dose on the scale before a shot. The dose is recorded with the shot, and a profile with Target by ratio stops at the dose \u00d7 the ratio. The profile's saved dose brews exactly its target yield.",
+        "Shotdeck notices when the shots of a profile run faster or slower although nothing was changed. It tells you which way to turn the grinder.",
+        "Keep a bag for each bean. Shotdeck shows how fresh the beans are and how many shots are left, and can remind you when the beans run low.",
+        "Home Assistant and other programs in your home network can read Shotdeck's state, switch the machine on or to standby, and select a profile. This is off until you switch it on under Settings \u2192 Home Assistant & local API.",
+        "The display now speaks German wherever German is chosen. One language setting covers the display and the web interface.",
+        "Use a saved shot as a profile's ideal flow curve. Shotdeck reminds you when a backflush, the water filter, descaling or the group gasket is due.",
+        "You can switch the machine Bluetooth connection off, for example to use the La Marzocco app. On REV15, the status light shows steady green when the machine is ready. Fixed: an update after a factory reset could leave Shotdeck stopped, and the screen flashed white at start."
+      ],
+      "version": "0.2.15b1"
+    },
     {
       "channel": "stable",
       "notes": [
@@ -400,12 +415,12 @@
     "builder_hostname": "shotdeck-dev",
     "nuitka_version": "4.0.8",
     "python_version": "Python 3.13.5",
-    "sbom_sha256": "1c9468aff2812111ef15268edabab0366948c06ce4059a107bfe8b0191813b81",
-    "source_commit": "869af6efcf41eda63c53ff61717bd2c896a3f043",
-    "source_tree_sha256": "070dbea1edf1d5c769b19ec352978e88e642208b7e31a9815f26c7bbd558205c",
-    "version": "0.2.15b1"
+    "sbom_sha256": "251c16727894948c932a1b20d4b92c0d7ef8f094779c0e1ff77cfbb64aa8019e",
+    "source_commit": "29515ef48e74729553bb8008721167c7577cb7c3",
+    "source_tree_sha256": "953b87a4426c677bfe5b6fde93dac0209065fcc38f045f11c5b711463cb5237f",
+    "version": "0.2.15"
   },
-  "released_at": "2026-12-06T20:23:13.224054+00:00",
+  "released_at": "2026-12-09T20:29:12.534664+00:00",
   "rollback": {
     "allow_manual_rollback": true,
     "health_check_timeout_seconds": 120,
@@ -424,7 +439,7 @@
   "signature": {
     "algorithm": "ed25519",
     "key_id": "1bdca8325d814999",
-    "value": "GnmpePpH8ANm4MHORyrke1ch50xAVxP09zdqEKnbfA/hNElYkDW+LiqKG9LRCrLCoaKtSvhVaRf7VpGvpUtJDA=="
+    "value": "0nwd1IllJSi0/WceejmKxZqMe7UTVafznj85Yha1g79qefLIrCcQ9t7vOZKE6oFj1GiDqsTKvsnWsUGpjFGxDw=="
   },
-  "version": "0.2.15b1"
+  "version": "0.2.15"
 }
