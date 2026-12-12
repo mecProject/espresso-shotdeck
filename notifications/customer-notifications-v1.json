@@ -6,7 +6,7 @@
   },
   "document_type": "com.espresso-shotdeck.customer-notification-feed",
   "feed_id": "production",
-  "issued_at": "2026-12-09T20:55:31Z",
+  "issued_at": "2026-12-12T13:12:45Z",
   "notifications": [
     {
       "dismissible": true,
@@ -19,16 +19,28 @@
       "starts_at": "",
       "title": "Shotdeck 0.2.15",
       "title_de": "Shotdeck 0.2.15"
+    },
+    {
+      "dismissible": true,
+      "expires_at": "2027-01-11T13:12:45Z",
+      "id": "shotdeck-update-0.2.16",
+      "message": "Shotdeck 0.2.16 is available: bugs fixed. In the paired web interface, open Settings \u2192 Software updates, then choose Check now and Update now.",
+      "message_de": "Shotdeck 0.2.16 ist verf\u00fcgbar: Fehler behoben. \u00d6ffne in der gekoppelten Weboberfl\u00e4che Einstellungen \u2192 Software-Updates und w\u00e4hle Jetzt pr\u00fcfen, dann Jetzt aktualisieren.",
+      "revision": 1,
+      "severity": "info",
+      "starts_at": "",
+      "title": "Shotdeck 0.2.16",
+      "title_de": "Shotdeck 0.2.16"
     }
   ],
   "product": "shotdeck",
   "schema_version": 1,
-  "sequence": 40,
+  "sequence": 41,
   "signature": {
     "algorithm": "ed25519",
     "key_id": "ca5997ea0fbfabe2",
-    "value": "ZMpDZBhBJd7ST0QYexGwqjdrpxOlc4iE36EBhCzu0IaTzamVF/h16OlKPkYCSQWgVdkYY98epsq0+aKY6sC9Aw=="
+    "value": "/vejFha9W1fLGnC5Lj9yzaQ6tTMzFiV8KNFz3rIOHglrebucYm1VpEs/AiGuZuiAA0wnk1/JP688QzJjO7zGAQ=="
   },
   "trust_epoch": 1,
-  "valid_until": "2027-01-09T20:55:31Z"
+  "valid_until": "2027-01-12T13:12:45Z"
 }
