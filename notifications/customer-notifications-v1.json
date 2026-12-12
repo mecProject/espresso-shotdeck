@@ -6,20 +6,8 @@
   },
   "document_type": "com.espresso-shotdeck.customer-notification-feed",
   "feed_id": "production",
-  "issued_at": "2026-12-12T13:12:45Z",
+  "issued_at": "2026-12-12T13:16:58Z",
   "notifications": [
-    {
-      "dismissible": true,
-      "expires_at": "2027-01-08T20:50:18Z",
-      "id": "shotdeck-update-0.2.15",
-      "message": "New: weigh your dose on the scale before a shot, keep a bag for each bean, get a hint when your shots drift, connect Home Assistant, and use the display in German. Wireless brew by weight is withdrawn: with La Marzocco's current machine firmware it no longer stops a shot. If your Shotdeck was set to wireless, have your installer reconnect the paddle cable and stop each shot with the paddle until then. In the paired web interface, open Settings \u2192 Software updates, then choose Check now and Update now.",
-      "message_de": "Neu: Dosis vor dem Bezug wiegen, Packung je Bohne, Hinweis, wenn Bez\u00fcge abweichen, Home Assistant und Deutsch auf dem Display. Kabelloses Brew by Weight entf\u00e4llt: Mit La Marzoccos aktueller Maschinen-Firmware stoppt es keinen Bezug mehr. War dein Shotdeck auf kabellos gestellt, lass das Br\u00fchhebel-Kabel vom Installateur wieder anschlie\u00dfen und stoppe bis dahin jeden Bezug am Br\u00fchhebel. \u00d6ffne in der gekoppelten Weboberfl\u00e4che Einstellungen \u2192 Software-Updates und w\u00e4hle Jetzt pr\u00fcfen, dann Jetzt aktualisieren.",
-      "revision": 1,
-      "severity": "info",
-      "starts_at": "",
-      "title": "Shotdeck 0.2.15",
-      "title_de": "Shotdeck 0.2.15"
-    },
     {
       "dismissible": true,
       "expires_at": "2027-01-11T13:12:45Z",
@@ -35,12 +23,12 @@
   ],
   "product": "shotdeck",
   "schema_version": 1,
-  "sequence": 41,
+  "sequence": 42,
   "signature": {
     "algorithm": "ed25519",
     "key_id": "ca5997ea0fbfabe2",
-    "value": "/vejFha9W1fLGnC5Lj9yzaQ6tTMzFiV8KNFz3rIOHglrebucYm1VpEs/AiGuZuiAA0wnk1/JP688QzJjO7zGAQ=="
+    "value": "WuQw9SM36u5WjV7btax+lfsPzILHxxIvO8Lm8RtOC0BWLDATz/2oFK+BGVelr+1MJIQ9eRnjupiLb6qd2s5VCQ=="
   },
   "trust_epoch": 1,
-  "valid_until": "2027-01-12T13:12:45Z"
+  "valid_until": "2027-01-12T13:16:58Z"
 }
