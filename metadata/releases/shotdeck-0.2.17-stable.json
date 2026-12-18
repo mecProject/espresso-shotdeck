@@ -1,0 +1,48 @@
+{
+  "channel": "stable",
+  "full_artifact": {
+    "filename": "shotdeck-0.2.17-full.tar.gz",
+    "install_tree_sha256": "8321e3581c7de91da71074650de50dd2a63a6114bf662091a3a6911711e1ab36",
+    "sha256": "02c91741ade7ba959c0b6d80c33da520b783ad0f55e69ecdd6745da2ba883376",
+    "size": 66033132,
+    "url": "https://support.espresso-shotdeck.com/updates/artifacts/shotdeck-0.2.17-full.tar.gz"
+  },
+  "min_updater_version": "0.2.4",
+  "notes": [
+    "Bugs fixed."
+  ],
+  "patch_artifacts": [],
+  "product": "shotdeck",
+  "provenance": {
+    "builder_architecture": "aarch64",
+    "builder_hostname": "shotdeck-dev",
+    "nuitka_version": "4.0.8",
+    "python_version": "Python 3.13.5",
+    "sbom_sha256": "35dc4418e74eacf6e8784641adf98f8cdac967c4054eb015dc24f2856e7484e8",
+    "source_commit": "a4e13ff5e904cf00a782c015a58e47f0d6ce164b",
+    "source_tree_sha256": "3535446dba885b61191356e1a0747fdaa521f5c0d72ce6c5246fe5336d681c0b",
+    "version": "0.2.17"
+  },
+  "released_at": "2026-12-18T11:42:24.556595+00:00",
+  "rollback": {
+    "allow_manual_rollback": true,
+    "health_check_timeout_seconds": 120,
+    "keep_versions": 2
+  },
+  "rollout": {
+    "allow_downgrade": false,
+    "allowlist_tags": [],
+    "channels": [
+      "stable"
+    ],
+    "device_fingerprints": [],
+    "hardware_groups": []
+  },
+  "schema_version": "1.0",
+  "signature": {
+    "algorithm": "ed25519",
+    "key_id": "1bdca8325d814999",
+    "value": "eqJ8ogDuMwfIzKy+WinefmZtVRhHX2MN/6ClPKr4WrfU1Tc+RR5lZvPsXdDLi2mHjoclV0jNY1ILKiSG7YDiAQ=="
+  },
+  "version": "0.2.17"
+}
