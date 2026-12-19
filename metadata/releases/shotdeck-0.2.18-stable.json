@@ -1,0 +1,50 @@
+{
+  "channel": "stable",
+  "full_artifact": {
+    "filename": "shotdeck-0.2.18-full.tar.gz",
+    "install_tree_sha256": "1386554d071aa6ba56e47468c232c1e6c449847cc7aacf724a7d2ebd016d5ca6",
+    "sha256": "4bf4a725c122c34987faf5065c3d5409ce590d00d20858ceb7a3cbe80d8be638",
+    "size": 66583642,
+    "url": "https://support.espresso-shotdeck.com/updates/artifacts/shotdeck-0.2.18-full.tar.gz"
+  },
+  "min_updater_version": "0.2.4",
+  "notes": [
+    "Support for E65 and E80 GbS grinders (experimental).",
+    "Bugs fixed.",
+    "Restore fixed."
+  ],
+  "patch_artifacts": [],
+  "product": "shotdeck",
+  "provenance": {
+    "builder_architecture": "aarch64",
+    "builder_hostname": "shotdeck-dev",
+    "nuitka_version": "4.0.8",
+    "python_version": "Python 3.13.5",
+    "sbom_sha256": "57e0357e3b1cfe0f4cae7b9dc671b50cedaaae8b336f744e54f5c62974341529",
+    "source_commit": "e4c95c7908c72ed581098174d017f236ff4b98ec",
+    "source_tree_sha256": "80f5abbd2090a2e0c4b096c2da46a37adc7c82fbc9b018e86df4bd5b4265aae2",
+    "version": "0.2.18"
+  },
+  "released_at": "2026-12-19T20:04:50.710254+00:00",
+  "rollback": {
+    "allow_manual_rollback": true,
+    "health_check_timeout_seconds": 120,
+    "keep_versions": 2
+  },
+  "rollout": {
+    "allow_downgrade": false,
+    "allowlist_tags": [],
+    "channels": [
+      "stable"
+    ],
+    "device_fingerprints": [],
+    "hardware_groups": []
+  },
+  "schema_version": "1.0",
+  "signature": {
+    "algorithm": "ed25519",
+    "key_id": "1bdca8325d814999",
+    "value": "pnQwuXJbyirPWuRsbxFMkhhfYtdO9UVaOTp4U044pg10533bCimKC0JxmXc1xmJ4JyE/B+sx0M/OJOCubsviBA=="
+  },
+  "version": "0.2.18"
+}
